@@ -74,5 +74,8 @@
   "author": "Scott Gibson",
   "publishConfig": {
     "access": "public"
+  },
+  "resolutions": {
+    "minimatch": "^11.0.8"
   }
 }
